@@ -134,6 +134,15 @@ end
 	addInputEntryKey({pressed = devCmds.Cmd681, cockpit_device_id  = devices.MAIN, value_pressed = 1.0, name = _('Airbrake Off'), category = {_('Throttle lever'), _('Flight Control'), _('*Essential binds*')}})
 	addInputEntryKey({pressed = devCmds.Cmd682, cockpit_device_id  = devices.MAIN, value_pressed = 1.0, name = _('Airbrake Neutral'), category = {_('Throttle lever'), _('Flight Control'), _('*Essential binds*')}})
 
+-- Throttle cut/idle
+	addInputEntryKey({down = devCmds.Cmd37, up = devCmds.Cmd37, cockpit_device_id = devices.MAIN, value_down = 1.0, value_up = 0.0, name = _('Throttle Cut/Idle switch - toggle Cut/Idle'), category = {_('Left console'), _('Engine')}},
+	{{key = 'I'}})
+	addInputEntryKey({down = devCmds.Cmd32, up = devCmds.Cmd32, cockpit_device_id = devices.MAIN, value_down = 1.0, value_up = 0.0, name = _('Throttle Cut/Idle switch - Cut'), category = {_('Left console'), _('Engine')}},
+	{{key = 'I', reformers = {"LCtrl"}}})
+	addInputEntryKey({down = devCmds.Cmd32, up = devCmds.Cmd32, cockpit_device_id = devices.MAIN, value_down = 0.75, value_up = 0.0, name = _('Throttle Cut/Idle switch - Idle'), category = {_('Left console'), _('Engine')}},
+	{{key = 'I', reformers = {"LShift"}}})
+	addInputEntryKey({down = devCmds.Cmd33, up = devCmds.Cmd33, cockpit_device_id = devices.MAIN, value_down = 1.0, value_up = 0.0, name = _('Throttle Cut/Idle switch - Cut while held pressed'), category = {_('Left console'), _('Engine')}},
+	{{key = 'I', reformers = {"LAlt"}}})	
 
 -- Rudder Pedals
 
@@ -831,9 +840,9 @@ end
 	addInputEntryKey({down = devCmds.Cmd396, cockpit_device_id = devices.MAIN, value_down = -0.1, name = _('Forward firing master arming switch guard - CLOSE'), category = {_('Instrument panel'), _('Weapons system'), _('Armament control panel')}})
 
 	-- Forward firing master arming switch
-	addInputEntryKey({down = devCmds.Cmd397, cockpit_device_id = devices.MAIN, value_down = 1.0, name = _('Forward firing master arming switch - ARMT & CAM'), category = {_('Instrument panel'), _('Weapons system'), _('Armament control panel')}})
-	addInputEntryKey({down = devCmds.Cmd397, cockpit_device_id = devices.MAIN, value_down = 0.0, name = _('Forward firing master arming switch - OFF'), category = {_('Instrument panel'), _('Weapons system'), _('Armament control panel')}})	
-	addInputEntryKey({down = devCmds.Cmd397, cockpit_device_id = devices.MAIN, value_down = -1.0, name = _('Forward firing master arming switch - CAM'), category = {_('Instrument panel'), _('Weapons system'), _('Armament control panel')}})
+	addInputEntryKey({down = devCmds.Cmd401, cockpit_device_id = devices.MAIN, value_down = 1.0, name = _('Forward firing master arming switch - ARMT & CAM'), category = {_('Instrument panel'), _('Weapons system'), _('Armament control panel')}})
+	addInputEntryKey({down = devCmds.Cmd401, cockpit_device_id = devices.MAIN, value_down = 0.5, name = _('Forward firing master arming switch - OFF'), category = {_('Instrument panel'), _('Weapons system'), _('Armament control panel')}})
+	addInputEntryKey({down = devCmds.Cmd401, cockpit_device_id = devices.MAIN, value_down = 0.0, name = _('Forward firing master arming switch - CAM'), category = {_('Instrument panel'), _('Weapons system'), _('Armament control panel')}})
 
 	-- Infrared sight switch
 	addInputEntryKey({down = devCmds.Cmd398, cockpit_device_id = devices.MAIN, value_down = 1.0, name = _('Infrared sight switch - ON'), category = {_('Instrument panel'), _('Weapons system'), _('Armament control panel')}})
@@ -1078,16 +1087,16 @@ end
 	addInputEntryKey({down = devCmds.Cmd150, cockpit_device_id = devices.MAIN, value_down = -1.0, name = _('PHI mode selector - Counterclockwise'), category = {_('Instrument panel'), _('Navigation'), _('Position and homing indicator (PHI)')}})
 	
 	-- Grivation set knob
-	addInputEntryKey({pressed = devCmds.Cmd151, up = devCmds.Cmd151, cockpit_device_id  = devices.MAIN, value_pressed = 0.5, value_up = 0.0, name = _('Grivation set knob - Clockwise'), category = {_('Instrument panel'), _('Navigation'), _('Position and homing indicator (PHI)')}})
-	addInputEntryKey({pressed = devCmds.Cmd151, up = devCmds.Cmd151, cockpit_device_id  = devices.MAIN, value_pressed = -0.5, value_up = 0.0, name = _('Grivation set knob - Counterclockwise'), category = {_('Instrument panel'), _('Navigation'), _('Position and homing indicator (PHI)')}})
+	addInputEntryKey({pressed = devCmds.Cmd932, up = devCmds.Cmd932, cockpit_device_id  = devices.MAIN, value_pressed = 0.5, value_up = 0.0, name = _('Grivation set knob - Clockwise'), category = {_('Instrument panel'), _('Navigation'), _('Position and homing indicator (PHI)')}})
+	addInputEntryKey({pressed = devCmds.Cmd932, up = devCmds.Cmd932, cockpit_device_id  = devices.MAIN, value_pressed = -0.015, value_up = 0.0, name = _('Grivation set knob - Counterclockwise'), category = {_('Instrument panel'), _('Navigation'), _('Position and homing indicator (PHI)')}})
 	
 	-- Distance set knob
-	addInputEntryKey({pressed = devCmds.Cmd152, up = devCmds.Cmd152, cockpit_device_id  = devices.MAIN, value_pressed = 0.5, value_up = 0.0, name = _('Distance set knob - Clockwise'), category = {_('Instrument panel'), _('Navigation'), _('Position and homing indicator (PHI)')}})
-	addInputEntryKey({pressed = devCmds.Cmd152, up = devCmds.Cmd152, cockpit_device_id  = devices.MAIN, value_pressed = -0.5, value_up = 0.0, name = _('Distance set knob - Counterclockwise'), category = {_('Instrument panel'), _('Navigation'), _('Position and homing indicator (PHI)')}})
+	addInputEntryKey({pressed = devCmds.Cmd934, up = devCmds.Cmd934, cockpit_device_id  = devices.MAIN, value_pressed = 0.015, value_up = 0.0, name = _('Distance set knob - Clockwise'), category = {_('Instrument panel'), _('Navigation'), _('Position and homing indicator (PHI)')}})
+	addInputEntryKey({pressed = devCmds.Cmd934, up = devCmds.Cmd934, cockpit_device_id  = devices.MAIN, value_pressed = -0.015, value_up = 0.0, name = _('Distance set knob - Counterclockwise'), category = {_('Instrument panel'), _('Navigation'), _('Position and homing indicator (PHI)')}})
 	
 	-- Bearing set knob
-	addInputEntryKey({pressed = devCmds.Cmd153, up = devCmds.Cmd153, cockpit_device_id  = devices.MAIN, value_pressed = 0.5, value_up = 0.0, name = _('Bearing set knob - Clockwise'), category = {_('Instrument panel'), _('Navigation'), _('Position and homing indicator (PHI)')}})
-	addInputEntryKey({pressed = devCmds.Cmd153, up = devCmds.Cmd153, cockpit_device_id  = devices.MAIN, value_pressed = -0.5, value_up = 0.0, name = _('Bearing set knob - Counterclockwise'), category = {_('Instrument panel'), _('Navigation'), _('Position and homing indicator (PHI)')}})
+	addInputEntryKey({pressed = devCmds.Cmd936, up = devCmds.Cmd936, cockpit_device_id  = devices.MAIN, value_pressed = 0.015, value_up = 0.0, name = _('Bearing set knob - Clockwise'), category = {_('Instrument panel'), _('Navigation'), _('Position and homing indicator (PHI)')}})
+	addInputEntryKey({pressed = devCmds.Cmd936, up = devCmds.Cmd936, cockpit_device_id  = devices.MAIN, value_pressed = -0.015, value_up = 0.0, name = _('Bearing set knob - Counterclockwise'), category = {_('Instrument panel'), _('Navigation'), _('Position and homing indicator (PHI)')}})
 
 -- PHI navigation control panel
 	
