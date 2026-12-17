@@ -212,12 +212,13 @@ end
 	addInputEntryKey({down = iCommandPlaneFlapsOff,													name = _('Slat/Flap lever - one step up'),			category = {_('Throttle quadrant'), _('Flight Control'), _('Hydraulic system'), _('*Essential binds*')}},
 		{{key = 'F', reformers = {'LCtrl'}}})
 
-	addInputEntryKey({down = devCmds.Cmd83, cockpit_device_id = devices.MAIN, value_down = 1.0, name = _('Flap lever - landing flaps'), category = {_('Left console'), _('Wing flap system')}},
+	addInputEntryKey({down = devCmds.Cmd83, cockpit_device_id = devices.MAIN, value_down = 1.0, name = _('Flap lever - landing flaps'), category = {_('Throttle quadrant'), _('Wing flap system'), _('*Essential binds*')}},
 	{{key = 'F', reformers = {"LWin"}}})
-	addInputEntryKey({down = devCmds.Cmd82, cockpit_device_id = devices.MAIN, value_down = 1.0, name = _('Flap lever - T.O. flaps'), category = {_('Left console'), _('Wing flap system')}},
+	addInputEntryKey({down = devCmds.Cmd82, cockpit_device_id = devices.MAIN, value_down = 1.0, name = _('Flap lever - T.O. flaps'), category = {_('Throttle quadrant'), _('Wing flap system'), _('*Essential binds*')}},
 	{{key = 'F', reformers = {"RAlt"}}})
-	addInputEntryKey({down = devCmds.Cmd81, cockpit_device_id = devices.MAIN, value_down = 1.0, name = _('Flap lever - full up'), category = {_('Left console'), _('Wing flap system')}},
+	addInputEntryKey({down = devCmds.Cmd81, cockpit_device_id = devices.MAIN, value_down = 1.0, name = _('Flap lever - full up'), category = {_('Throttle quadrant'), _('Wing flap system'), _('*Essential binds*')}},
 	{{key = 'F', reformers = {"LAlt"}}})
+
 -- Flap assymetry panel
 	
 	-- Event button
